@@ -1,0 +1,106 @@
+baseURL = "https://adikrishnan.dev/"
+locale = "en-us"
+title = "adikrishnan.dev"
+theme = "PaperMod"
+enableRobotsTXT = true
+enableEmoji = true
+buildDrafts = false
+buildFuture = false
+pygmentsUseClasses = true
+
+# Generate a clean /tags/ and /categories/ taxonomy
+[taxonomies]
+  tag = "tags"
+  category = "categories"
+
+[params]
+  # Site metadata
+  author = "Adi Krishnan"
+  description = "Personal blog of Adi Krishnan — notes on software, systems, and side projects."
+  keywords = ["blog", "personal", "software", "engineering"]
+
+  # Appearance
+  defaultTheme = "auto"          # auto | light | dark
+  ShowReadingTime = true
+  ShowWordCount = true
+  ShowBreadCrumbs = true
+  ShowShareButtons = false
+  ShowPostNavLinks = true
+  ShowCodeCopyButtons = true
+  ShowToc = true
+  TocOpen = false
+
+  # Home page
+  ShowAllPagesInArchive = true
+  mainSections = ["posts"]
+
+  # Cover images
+  [params.cover]
+    alt = "Cover image"
+    caption = false
+    hidden = true              # hide cover on full post page
+    hiddenInList = false       # show cover on listing
+    responsiveImages = true
+
+  # Social / home info
+  [params.homeInfoParams]
+    Title = "Hi there 👋"
+    Content = """
+I'm **Adi Krishnan**. I write about software, systems, and the occasional side project.
+This is where I keep my notes — read at your own risk.
+"""
+
+  [[params.socialIcons]]
+    name = "github"
+    url = "https://github.com/adikrishnan"
+
+  [[params.socialIcons]]
+    name = "rss"
+    url = "/index.xml"
+
+  # SEO / Open Graph
+  [params.editPost]
+    URL = "https://github.com/adikrishnan/adikrishnan.github.io/edit/main/content"
+    Text = "Suggest Changes"
+    appendFilePath = true
+
+# Main menu
+[menus]
+[[menus.main]]
+  identifier = "posts"
+  name = "Posts"
+  url = "/posts/"
+  weight = 10
+[[menus.main]]
+  identifier = "tags"
+  name = "Tags"
+  url = "/tags/"
+  weight = 20
+[[menus.main]]
+  identifier = "search"
+  name = "Search"
+  url = "/search/"
+  weight = 30
+[[menus.main]]
+  identifier = "about"
+  name = "About"
+  url = "/about/"
+  weight = 40
+
+# Sitemap
+[sitemap]
+  changefreq = "weekly"
+  priority = 0.5
+
+# Markup
+[markup]
+  [markup.highlight]
+    lineNos = false
+    codeFences = true
+    guessSyntax = true
+    tabWidth = 2
+  [markup.goldmark]
+    [markup.goldmark.parser]
+      [markup.goldmark.parser.attribute]
+        title = true
+        block = true
