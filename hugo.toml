@@ -16,8 +16,8 @@ pygmentsUseClasses = true
 [params]
   # Site metadata
   author = "Adi Krishnan"
-  description = "Personal blog of Adi Krishnan — notes on software, systems, and side projects."
-  keywords = ["blog", "personal", "software", "engineering"]
+  description = "Personal blog of Adi Krishnan - notes on software, systems, and side projects."
+  keywords = ["blog", "personal", "system design", "engineering"]
 
   # Appearance
   defaultTheme = "auto"          # auto | light | dark
@@ -42,17 +42,19 @@ pygmentsUseClasses = true
     hiddenInList = false       # show cover on listing
     responsiveImages = true
 
-  # Social / home info
+  # Social
   [params.homeInfoParams]
-    Title = "Hi there 👋"
-    Content = """
-I'm **Adi Krishnan**. I write about software, systems, and the occasional side project.
-This is where I keep my notes — read at your own risk.
-"""
+    Title = ""
+    Content = ""
+    AlignSocialIconsTo = "center"
 
   [[params.socialIcons]]
     name = "github"
     url = "https://github.com/adikrishnan"
+
+  [[params.socialIcons]]
+    name = "linkedin"
+    url = "https://www.linkedin.com/in/adikrishnan/"
 
   [[params.socialIcons]]
     name = "rss"
@@ -66,11 +68,6 @@ This is where I keep my notes — read at your own risk.
 
 # Main menu
 [menus]
-[[menus.main]]
-  identifier = "posts"
-  name = "Posts"
-  url = "/posts/"
-  weight = 10
 [[menus.main]]
   identifier = "tags"
   name = "Tags"
@@ -89,7 +86,7 @@ This is where I keep my notes — read at your own risk.
 
 # Sitemap
 [sitemap]
-  changefreq = "weekly"
+  changefreq = "monthly"
   priority = 0.5
 
 # Markup
