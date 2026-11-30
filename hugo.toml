@@ -61,10 +61,6 @@ pygmentsUseClasses = true
     url = "/index.xml"
 
   # SEO / Open Graph
-  [params.editPost]
-    URL = "https://github.com/adikrishnan/adikrishnan.github.io/edit/main/content"
-    Text = "Suggest Changes"
-    appendFilePath = true
 
 # Main menu
 [menus]
