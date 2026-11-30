@@ -48,13 +48,30 @@ Pushing to `main` triggers `.github/workflows/hugo.yml`, which builds the site w
 
 `adikrishnan.dev` is configured via `static/CNAME` and the repository's Pages settings. DNS records required:
 
-| Type  | Host | Value                       |
-|-------|------|-----------------------------|
-| A     | `@`  | `185.199.108.153`           |
-| A     | `@`  | `185.199.109.153`           |
-| A     | `@`  | `185.199.110.153`           |
-| A     | `@`  | `185.199.111.153`           |
-| CNAME | `www`| `adikrishnan.github.io`     |
+### Apex domain (`adikrishnan.dev`) — choose ONE approach
+
+**Option A: A records** (works with all DNS providers)
+
+| Type | Host | Value             |
+|------|------|-------------------|
+| A    | `@`  | `185.199.108.153` |
+| A    | `@`  | `185.199.109.153` |
+| A    | `@`  | `185.199.110.153` |
+| A    | `@`  | `185.199.111.153` |
+
+**Option B: CNAME flattening** (if your DNS provider supports CNAME/ALIAS at the apex, e.g. Cloudflare, Namecheap)
+
+| Type  | Host  | Value                       |
+|-------|-------|-----------------------------|
+| CNAME | _(empty)_ | `adikrishnan.github.io` |
+
+> **Note:** Some registrars require the Host/Name field to be left **empty** (or use `@`) for the apex domain. Standard DNS does not allow CNAME at the apex, but providers that support flattening will resolve it to A records automatically.
+
+### `www` subdomain (optional — GitHub redirects to apex)
+
+| Type  | Host  | Value                       |
+|-------|-------|-----------------------------|
+| CNAME | `www` | `adikrishnan.github.io`     |
 
 ## License
 
