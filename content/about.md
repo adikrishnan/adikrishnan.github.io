@@ -1,18 +1,18 @@
 +++
 title = "About"
-date = "2026-11-29"
+date = "2026-11-30"
 draft = false
 description = "About Adi Krishnan and this blog"
+ShowReadingTime = false
+ShowWordCount = false
 +++
 
-Hi, I'm **Adi Krishnan** — a software engineer who likes building things on the internet.
+Hi, I'm Adi Krishnan. I have worked as a DevOps engineer, a software engineer and am currently a data engineer.
 
-This blog is where I keep my notes on:
+This blog is where I publish my thoughts and opinions about -
 
-- Software engineering & systems design
-- Tools, workflows, and developer experience
-- Side projects and experiments
+- Engineering and tech
+- System design and architecture
+- AI
 
-It's built with [Hugo](https://gohugo.io) and the [PaperMod](https://github.com/adityatelange/hugo-PaperMod) theme, hosted on [GitHub Pages](https://pages.github.com). You can find the source on [GitHub](https://github.com/adikrishnan/adikrishnan.github.io).
-
-Reach me on GitHub: [@adikrishnan](https://github.com/adikrishnan).
+and many other topics that are of interest to me.
